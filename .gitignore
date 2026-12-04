@@ -42,3 +42,6 @@ coverage
 # Misc
 .babelrc
 
+
+# Claude Code local settings (saved permission rules can contain secrets)
+.claude/settings.local.json
